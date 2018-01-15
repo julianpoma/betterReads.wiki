@@ -124,7 +124,7 @@ Error: `500`
 Delete an user.
 
 #### Response
-* number of users deleted.
+* number of users deleted
 * status
 * message
 
