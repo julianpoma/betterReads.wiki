@@ -1,8 +1,6 @@
 The APP itself consists on 3 main models.
 
 ## User
-Attributes:
-
 ```
 {
   email: String, Required 
@@ -16,8 +14,6 @@ Attributes:
 ```
 
 ## Author
-Attributes:
-
 ```
 {
   name: String, Required 
@@ -33,7 +29,6 @@ Attributes:
 ```
 
 ## Book
-Attributes:
 ```
 {
   isbn: String, Required 
