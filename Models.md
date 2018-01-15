@@ -1,4 +1,3 @@
-# Models
 The APP itself consists on 3 main models.
 
 ## User
