@@ -3,44 +3,61 @@ The APP itself consists on 3 main models.
 ## User
 Attributes:
 
-* `email: String, Required`
-* `password: String, Hashed`
-* `name: String, Required`
-* `surname: String, Required`
-* `dateOfBirth: String, Required`
-* `gender: Enum: [M, F]`
-* `library: Array of Book`
+```
+{
+  email: String, Required 
+  password: String, Hashed 
+  name: String, Required 
+  surname: String, Required 
+  dateOfBirth: String, Required 
+  gender: Enum: [M, F] 
+  library: Array of Book 
+}
+```
 
 ## Author
 Attributes:
 
-* `name: String, Required`
-* `surname: String, Required`
-* `dateOfBirth: String, Required`
-* `dateOfDeath: String`
-* `gender: Enum: [M, F]`
-* `nationality: String`
-* `language: String`
-* `photo: String`
-* `books: Array of Book`
-
+```
+{
+  name: String, Required 
+  surname: String, Required 
+  dateOfBirth: String, Required 
+  dateOfDeath: String 
+  gender: Enum: [M, F] 
+  nationality: String 
+  language: String 
+  photo: String 
+  books: Array of Book 
+}
+```
 
 ## Book
 Attributes:
+```
+{
+  isbn: String, Required 
+  title: String, Required 
 
-* `isbn: String, Required`
-* `title: String, Required`
-* `author: { name: String, Required, surname: String, Required }`
-* `description: String`
-* `image: String`
-* `genre: Enum: ['No ficción', 'Novela', 'Poesía', 'Ensayo', 'Terror', 'Filosofía', 'Policial', 'Fantástico', 'Biografía', 'Autobiografía', 'Diario de viajes'], Required`
-* `quotes: Array of quote`
-* `reviews: Array of review`
+  author: { 
+    name: String, Required, 
+    surname: String, Required 
+  } 
 
-Where a quote has the following structure
+  description: String 
+  image: String 
+  genre: Enum: ['No ficción', 'Novela', 'Poesía', 'Ensayo', 'Terror', 'Filosofía', 'Policial', 'Fantástico', 'Biografía', 'Autobiografía', 'Diario de viajes'], Required 
 
-`{ quote: String }`
+  quotes: {
+    quote: String
+  }
 
-and a review
-
-`{ stars: Number, comment: String, user: String }`
+  reviews: [
+    {
+      stars: Number,
+      comment: String,
+      user: String
+    }
+  ]
+}
+```
