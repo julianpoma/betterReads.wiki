@@ -71,7 +71,7 @@ Create a new user.
 * message
 
 Success: `201`,
-Email taken: `409`,
+Duplicated email: `409`,
 Error: `500`
 
 ***
