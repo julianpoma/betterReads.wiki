@@ -43,6 +43,14 @@ Attributes:
 * `reviews: Array of review`
 
 Where a quote has the following structure
-`{`
-`quote: String`
-`}`
+
+`{
+quote: String
+}`
+
+and a review
+`{
+stars: Number,
+comment: String,
+user: String
+}`
