@@ -27,7 +27,9 @@ Attributes:
 * email
 * library
 
-### GET /id
+Response: `200`
+
+### GET /{id}
 Retrive a single User.
 Attributes:
 * name
@@ -36,3 +38,16 @@ Attributes:
 * library
 * dateOfBirth
 * gender
+
+Response: `200`
+
+### POST /signup
+Create a new user. The body of the request:
+
+```
+{ 
+   email: {email}, 
+   password: {password} 
+}
+```
+
