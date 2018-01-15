@@ -21,17 +21,21 @@ Default URL: `http://localhost:3000/api/user`
 
 ### GET /
 Retrieve a collection of Users. 
-Attributes:
+
+#### Attributes
 * name
 * surname
 * email
 * library
 
-Response: `200`
+##### Status: 
+Success: `200`,
+Error: `500`
 
 ### GET /{id}
 Retrive a single User.
-Attributes:
+
+#### Attributes
 * name
 * surname
 * email
@@ -39,15 +43,54 @@ Attributes:
 * dateOfBirth
 * gender
 
-Response: `200`
+##### Status: 
+Success: `200`,
+Error: `500`
 
 ### POST /signup
-Create a new user. The body of the request:
+Create a new user. 
+
+#### Body (example)
 
 ```
 { 
-   email: {email}, 
-   password: {password} 
+  email: test@test.com
+  password: secret
+  name: Test
+  surname: Test
+  dateOfBirth: 2017-02-02
+  gender: M or F
 }
 ```
+
+#### Response
+* _id
+* email
+
+##### Status: 
+Success: `201`,
+Error: `500`
+
+___
+
+### POST /login
+Login with an account.
+
+#### Body (example)
+
+```
+{ 
+   email: test@test.com
+   password: secret
+}
+```
+
+#### Response
+* token
+
+##### Status: 
+Success: `201`,
+Fail auth: `401`,
+Error: `500`
+
 
