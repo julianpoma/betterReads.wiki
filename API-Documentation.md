@@ -28,9 +28,10 @@ Retrieve a collection of Users.
 * email
 * library
 
-##### Status: 
 Success: `200`,
 Error: `500`
+
+***
 
 ### GET /{id}
 Retrive a single User.
@@ -43,9 +44,10 @@ Retrive a single User.
 * dateOfBirth
 * gender
 
-##### Status: 
 Success: `200`,
 Error: `500`
+
+***
 
 ### POST /signup
 Create a new user. 
@@ -66,12 +68,13 @@ Create a new user.
 #### Response
 * _id
 * email
+* message
 
-##### Status: 
 Success: `201`,
+Email taken: `409`,
 Error: `500`
 
-___
+***
 
 ### POST /login
 Login with an account.
@@ -87,10 +90,44 @@ Login with an account.
 
 #### Response
 * token
+* message
 
-##### Status: 
 Success: `201`,
 Fail auth: `401`,
 Error: `500`
 
+***
+
+### PATCH /{id} - PROTECTED
+Update some attributes of an User. Available for the time being: *name, surname, dateOfBirth*.
+
+#### Body (example)
+```
+{
+  name: John,
+  surname: Doe,
+  dateOfBirth: 1993-12-31
+}
+```
+
+#### Response
+* number of attributes modified
+* status
+* message
+
+Success: `200`,
+Error: `500`
+
+***
+
+### DELETE /{id} - PROTECTED
+Delete an user.
+
+#### Response
+* number of users deleted.
+* status
+* message
+
+Success: `200`,
+Error: `500`
 
