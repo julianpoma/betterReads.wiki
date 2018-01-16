@@ -1,5 +1,9 @@
-## General comments
+### Index
+* [User](https://github.com/julianpoma/betterReads/wiki/API-Documentation/_edit#user)
+* [Author](https://github.com/julianpoma/betterReads/wiki/API-Documentation/_edit#author)
+* [Book]()
 
+## General comments
 ### Headers
 All request must be send with the following headers:
 
@@ -131,3 +135,89 @@ Delete an user.
 Success: `200`,
 Error: `500`
 
+## Author
+
+Default URL: `http://localhost:3000/api/author`
+
+### GET /
+Retrieve a collection of Authors. 
+
+#### Attributes
+* name
+* surname
+* gender
+
+Success: `200`,
+Error: `500`
+
+***
+
+### GET /{id}
+Retrive a single Author.
+
+#### Attributes
+* name
+* surname
+* dateOfBirth
+* dateOfDeath
+* nationality
+* language
+* photo
+* gender
+
+Success: `200`,
+Error: `500`
+
+***
+
+### POST /new
+Create a new Author. 
+
+#### Body (example)
+
+```
+{ 
+  name: Cal,
+  surname: Nerport,
+  dateOfBirth: 1985-09-23,
+  dateOfDeath: null,
+  nationality: US,
+  language: English,
+  photo: /path/to/photo,
+  gender: M
+}
+```
+
+#### Response
+* _id
+* name
+* surname
+
+Success: `201`,
+Error: `500`
+
+***
+
+### PATCH /{id}
+Update some attributes of the Author. Currently available:
+
+* dateOfDeath
+* nationality
+* language
+
+#### Body (example)
+```
+{ 
+  dateOfDeath: 2017-02-02,
+  nationality: Argentina,
+  language: Spanish,
+}
+```
+
+#### Response
+* status
+* number of attributes changed
+* message
+
+Success: `200`,
+Error: `500`
