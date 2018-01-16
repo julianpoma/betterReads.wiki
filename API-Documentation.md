@@ -1,6 +1,6 @@
 ### Index
-* [User](https://github.com/julianpoma/betterReads/wiki/API-Documentation/_edit#user)
-* [Author](https://github.com/julianpoma/betterReads/wiki/API-Documentation/_edit#author)
+* [User](https://github.com/julianpoma/betterReads/wiki/API-Documentation/#user)
+* [Author](https://github.com/julianpoma/betterReads/wiki/API-Documentation/#author)
 * [Book]()
 
 ## General comments
