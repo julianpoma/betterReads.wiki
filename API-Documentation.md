@@ -170,7 +170,7 @@ Error: `500`
 
 ***
 
-### POST /new
+### POST /new - PROTECTED
 Create a new Author. 
 
 #### Body (example)
@@ -198,7 +198,7 @@ Error: `500`
 
 ***
 
-### PATCH /{id}
+### PATCH /{id} - PROTECTED
 Update some attributes of the Author. Currently available:
 
 * dateOfDeath
