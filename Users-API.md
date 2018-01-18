@@ -1,8 +1,3 @@
-### Index
-* [User](https://github.com/julianpoma/betterReads/wiki/API-Documentation/#user)
-* [Author](https://github.com/julianpoma/betterReads/wiki/API-Documentation/#author)
-* [Book]()
-
 ## General comments
 ### Headers
 All request must be send with the following headers:
