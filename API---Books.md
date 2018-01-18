@@ -25,10 +25,32 @@ Retrieve a collection of Books.
 Attributes
 * isbn
 * title
-* author
+* author.name
+* author.surname
 * description
+* image
 
 Success: `200`, Error: `500`
+
+***
+
+### GET /{id}
+
+Retrieve a single book.
+
+Attributes
+* isbn
+* title
+* author.name
+* author.surname
+* description
+* image
+* quotes []
+* reviews []
+
+Success: `200`, Error: `500`
+
+***
 
 ### POST /new - PROTECTED
 
@@ -53,6 +75,7 @@ To add quotes and reviews to the book, please check the respective request.
 #### Response
 * _id
 * title
+* message
 
 Success: `201`, Error: `500`
 
