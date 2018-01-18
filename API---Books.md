@@ -19,3 +19,13 @@ On dev mode, the default URL is `http://localhost:3000/api`. To start your local
 Default URL: `http://localhost:3000/api/book`
 
 ### GET /
+
+Retrieve a collection of Books.
+
+Attributes
+* isbn
+* title
+* author
+* description
+
+Success: `200`, Error: `500`
