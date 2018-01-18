@@ -14,24 +14,6 @@ If a token is not passed or invalid, you will get a `401 Unauthorized` response.
 ### Dev mode
 On dev mode, the default URL is `http://localhost:3000/api`. To start your local server, you can type `npm start` in the console. The nodemon included package will execute.
 
-## User
-
-Default URL: `http://localhost:3000/api/user`
-
-### GET /
-Retrieve a collection of Users. 
-
-#### Attributes
-* name
-* surname
-* email
-* library
-
-Success: `200`,
-Error: `500`
-
-***
-
 ## Author
 
 Default URL: `http://localhost:3000/api/author`
