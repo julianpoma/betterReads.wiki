@@ -43,6 +43,7 @@ Create a new book instance.
   "name": "Cal",
   "surname": "Newport",
   "description": "Book of productivity",
+  "image": "path/to/image"
   "genre": "No ficción"
 }
 ```
