@@ -47,6 +47,12 @@ Create a new book instance.
 }
 ```
 
+To add quotes and reviews to the book, please check the respective request.
+
+#### Response
+* _id
+* title
+
 Success: `201`, Error: `500`
 
 
