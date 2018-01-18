@@ -29,3 +29,24 @@ Attributes
 * description
 
 Success: `200`, Error: `500`
+
+### POST /new - PROTECTED
+
+Create a new book instance.
+
+#### Body (example)
+
+```
+{
+  "isbn": "1231237812478123",
+  "title": "Deep Work",
+  "name": "Cal",
+  "surname": "Newport",
+  "description": "Book of productivity",
+  "genre": "No ficción"
+}
+```
+
+Success: `201`, Error: `500`
+
+
