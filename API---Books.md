@@ -96,3 +96,23 @@ Add a quote to a book.
 * message
 
 Success: `201`, Error: `500`
+
+***
+
+### POST /{id}/review
+
+Add a review to a book.
+
+#### Body (example)
+
+```
+{
+  "stars": "5",
+  "comment": "This book is great!",
+  "user": "John Doe"
+}
+```
+#### Response
+* message
+
+Success: `201`, Error: `500`
