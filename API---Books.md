@@ -79,4 +79,20 @@ To add quotes and reviews to the book, please check the respective request.
 
 Success: `201`, Error: `500`
 
+***
 
+### POST /{id}/quote - PROTECTED
+
+Add a quote to a book.
+
+#### Body (example)
+
+```
+{
+  "quote": "An awesome quote!"
+}
+```
+#### Response
+* message
+
+Success: `201`, Error: `500`
