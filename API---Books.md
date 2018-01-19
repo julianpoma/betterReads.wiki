@@ -74,19 +74,20 @@ To add quotes and reviews to the book, please check the respective request.
 
 #### Response
 * _id
-* title
 * message
+* code: 2
 
-Success: `201`, Error: `500`
+Code: `2 - Book created`
 
 If the name and surname on the body matches an Author which is already on the DB, the book will be added automatically to its array of books. In this case, the response will be
 
 #### Response
 * _id
-* title
 * message
 * author._id
+* code: 1
 
+Code: `1 - Book created and added to author`
 Success: `201`, Error: `500`
 
 ***
