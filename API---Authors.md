@@ -104,7 +104,7 @@ Error: `500`
 ***
 
 ### DELETE /{id} - PROTECTED
-Delete an User.
+Delete an Author. The books made by this author won't be deleted.
 
 #### Response
 * status
