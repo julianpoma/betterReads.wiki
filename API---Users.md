@@ -119,6 +119,28 @@ Error: `500`
 
 ***
 
+### POST /{id}/add/{bookid} - PROTECTED
+Add a book to the Author list of books.
+
+### Response
+* message
+
+Success: `201`,
+Error: `500`
+
+***
+
+### POST /{id}/remove/{bookid} - PROTECTED
+Remove a book from the Author list of books.
+
+### Response
+* message
+
+Success: `201`,
+Error: `500`
+
+***
+
 ### DELETE /{id} - PROTECTED
 Delete an user.
 
