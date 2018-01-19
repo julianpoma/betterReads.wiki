@@ -126,3 +126,31 @@ Add a review to a book.
 * message
 
 Success: `201`, Error: `500`
+
+***
+
+### PATCH /{id} - PROTECTED
+Update some attributes of the Book. Currently available:
+
+* title
+* description
+* image
+* genre
+
+#### Body (example)
+```
+{
+  "title": "How to be a greade A student",
+  "description": "Book of productivity",
+  "image": "path/to/image",
+  "genre": "No ficción"
+}
+```
+
+#### Response
+* status
+* number of attributes changed
+* message
+
+Success: `200`,
+Error: `500`
