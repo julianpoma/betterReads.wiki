@@ -100,3 +100,16 @@ Update some attributes of the Author. Currently available:
 
 Success: `200`,
 Error: `500`
+
+***
+
+### DELETE /{id} - PROTECTED
+Delete an User.
+
+#### Response
+* status
+* number of users deleted
+* message
+
+Success: `200`,
+Error: `500`
