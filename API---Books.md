@@ -88,6 +88,7 @@ If the name and surname on the body matches an Author which is already on the DB
 * code: 1
 
 Code: `1 - Book created and added to author`
+
 Success: `201`, Error: `500`
 
 ***
