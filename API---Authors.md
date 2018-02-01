@@ -24,7 +24,8 @@ Retrieve a collection of Authors.
 #### Attributes
 * name
 * surname
-* gender
+* dateOfBirth
+* dateOfDeath
 
 Success: `200`,
 Error: `500`
@@ -43,6 +44,7 @@ Retrive a single Author.
 * language
 * photo
 * gender
+* ocupation
 
 Success: `200`,
 Error: `500`
