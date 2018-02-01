@@ -125,6 +125,45 @@ Error: `500`
 
 ***
 
+### POST /{id}/quote - PROTECTED
+
+Add a quote to an Author.
+
+#### Body (example)
+
+```
+{
+  "quote": "An awesome quote!",
+  "user": "John Doe"
+}
+```
+#### Response
+* message
+
+Success: `201`, Error: `500`
+
+***
+
+### POST /{id}/review
+
+Add a review to an Author.
+
+#### Body (example)
+
+```
+{
+  "stars": "5",
+  "comment": "This author is great!",
+  "user": "John Doe"
+}
+```
+#### Response
+* message
+
+Success: `201`, Error: `500`
+
+***
+
 ### DELETE /{id} - PROTECTED
 Delete an Author. The books made by this author won't be deleted.
 
