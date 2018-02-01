@@ -25,6 +25,21 @@ The APP itself consists on 3 main models.
   language: String 
   photo: String 
   books: Array of Book 
+
+  quotes: [
+   {
+    quote: String
+    user: String
+   }
+  ]
+
+  reviews: [
+    {
+      stars: Number,
+      comment: String,
+      user: String
+    }
+  ]
 }
 ```
 
