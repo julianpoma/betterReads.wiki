@@ -43,9 +43,12 @@ The APP itself consists on 3 main models.
   image: String 
   genre: Enum: ['No ficción', 'Novela', 'Poesía', 'Ensayo', 'Terror', 'Filosofía', 'Policial', 'Fantástico', 'Biografía', 'Autobiografía', 'Diario de viajes'], Required 
 
-  quotes: {
+  quotes: [
+   {
     quote: String
-  }
+    user: String
+   }
+  ]
 
   reviews: [
     {
