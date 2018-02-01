@@ -101,7 +101,8 @@ Add a quote to a book.
 
 ```
 {
-  "quote": "An awesome quote!"
+  "quote": "An awesome quote!",
+  "user": "Test Test"
 }
 ```
 #### Response
