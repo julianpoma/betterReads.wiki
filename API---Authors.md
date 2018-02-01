@@ -65,7 +65,8 @@ Create a new Author.
   nationality: US,
   language: English,
   photo: /path/to/photo,
-  gender: M
+  gender: M,
+  ocupation: Writer
 }
 ```
 
@@ -93,7 +94,7 @@ Update some attributes of the Author. Currently available:
   dateOfDeath: 2017-02-02,
   nationality: Argentina,
   language: Spanish,
-  ocupation: Writter
+  ocupation: Writer
 }
 ```
 
