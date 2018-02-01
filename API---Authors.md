@@ -85,6 +85,7 @@ Update some attributes of the Author. Currently available:
 * dateOfDeath
 * nationality
 * language
+* ocupation
 
 #### Body (example)
 ```
@@ -92,6 +93,7 @@ Update some attributes of the Author. Currently available:
   dateOfDeath: 2017-02-02,
   nationality: Argentina,
   language: Spanish,
+  ocupation: Writter
 }
 ```
 
