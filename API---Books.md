@@ -29,8 +29,36 @@ Attributes
 * author.surname
 * description
 * image
+* reviews
+* quotes
+* genre
+* likes
 
 Success: `200`, Error: `500`
+
+If no books found, you will get a Status `200` with a message.
+
+***
+
+### GET /popular
+Get the most popular books, which have more than 10 likes.
+
+#### Attributes
+* isbn
+* title
+* author.name
+* author.surname
+* description
+* image
+* reviews
+* quotes
+* genre
+* likes
+
+Success: `200`,
+Error: `500`
+
+If no books found, you will get a Status `200` with a message.
 
 ***
 
@@ -45,8 +73,27 @@ Attributes
 * author.surname
 * description
 * image
-* quotes []
-* reviews []
+* likes
+* quotes
+* reviews
+
+Success: `200`, Error: `500`
+
+***
+
+### GET /genre/{genre}
+Get a list of books that match the :genre
+
+Attributes
+* isbn
+* title
+* author.name
+* author.surname
+* description
+* image
+* likes
+* quotes
+* reviews
 
 Success: `200`, Error: `500`
 
@@ -65,7 +112,7 @@ Create a new book instance.
   "name": "Cal",
   "surname": "Newport",
   "description": "Book of productivity",
-  "image": "path/to/image"
+  "image": *File*
   "genre": "No ficción"
 }
 ```
@@ -93,7 +140,7 @@ Success: `201`, Error: `500`
 
 ***
 
-### POST /{id}/quote - PROTECTED
+### POST /quote/{id} - PROTECTED
 
 Add a quote to a book.
 
@@ -112,7 +159,7 @@ Success: `201`, Error: `500`
 
 ***
 
-### POST /{id}/review
+### POST /review/{id} - PROTECTED
 
 Add a review to a book.
 
@@ -157,3 +204,31 @@ Update some attributes of the Book. Currently available:
 
 Success: `200`,
 Error: `500`
+
+***
+
+### PATCH /like/{id} - PROTECTED
+Like a book.
+
+#### Body (example)
+
+```
+{
+  likes: 1,
+}
+```
+#### Response
+* status
+* nModified
+* message
+
+Success: `201`, Error: `500`
+
+If no book was affected, you will get an `200` status with a message.
+
+### DELETE /{id}/{name}/{surname}
+Delete a book.
+
+This route will delete the book and also remove it from the author library.
+
+Success: `201`, Error: `500`
