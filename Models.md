@@ -22,21 +22,22 @@ The APP itself consists on 3 main models.
   dateOfDeath: String 
   gender: Enum: [M, F] 
   nationality: String 
-  language: String 
-  photo: String 
-  books: Array of Book 
+  language: String
+  ocupation: String
+  photo: File
+  books: Array of Book
 
   quotes: [
-   {
-    quote: String
-    user: String
-   }
-  ]
+    {
+      quote: String
+      user: String 
+    }
+  ],
 
   reviews: [
     {
-      stars: Number,
-      comment: String,
+      stars: Number
+      comment: String
       user: String
     }
   ]
@@ -50,25 +51,28 @@ The APP itself consists on 3 main models.
   title: String, Required 
 
   author: { 
-    name: String, Required, 
+    name: String, Required
     surname: String, Required 
   } 
 
   description: String 
-  image: String 
-  genre: Enum: ['No ficción', 'Novela', 'Poesía', 'Ensayo', 'Terror', 'Filosofía', 'Policial', 'Fantástico', 'Biografía', 'Autobiografía', 'Diario de viajes'], Required 
+  image: File 
+  
+  genre: Enum: ['No ficción', 'Novela', 'Poesía', 'Ensayo', 'Terror', 'Filosofía', 'Policial', 'Fantástico', 'Biografía', 'Autobiografía', 'Diario de viajes'], Required
+
+  likes: Number
 
   quotes: [
-   {
-    quote: String
-    user: String
-   }
+    {
+      quote: String
+      user: String
+    }
   ]
 
   reviews: [
     {
-      stars: Number,
-      comment: String,
+      stars: Number
+      comment: String
       user: String
     }
   ]
