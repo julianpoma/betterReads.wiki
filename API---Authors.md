@@ -26,9 +26,39 @@ Retrieve a collection of Authors.
 * surname
 * dateOfBirth
 * dateOfDeath
+* quotes
+* language
+* ocupation
+* nationality
+* photo
+* likes
 
 Success: `200`,
 Error: `500`
+
+If no authors found, you will get a Status `200` with a message.
+
+***
+
+### GET /popular
+Get the most popular authors, which have more than 10 likes.
+
+#### Attributes
+* name
+* surname
+* dateOfBirth
+* dateOfDeath
+* nationality
+* language
+* photo
+* gender
+* ocupation
+* quotes
+
+Success: `200`,
+Error: `500`
+
+If no authors found, you will get a Status `200` with a message.
 
 ***
 
@@ -45,6 +75,10 @@ Retrive a single Author.
 * photo
 * gender
 * ocupation
+* quotes
+* reviews
+
+If no author found, you will get a Status `200` with a message.
 
 Success: `200`,
 Error: `500`
@@ -66,6 +100,7 @@ Create a new Author.
   language: English,
   photo: /path/to/photo,
   gender: M,
+  photo: *File*,
   ocupation: Writer
 }
 ```
@@ -83,7 +118,9 @@ Error: `500`
 ### PATCH /{id} - PROTECTED
 Update some attributes of the Author. Currently available:
 
+* dateOfBirth
 * dateOfDeath
+* gender
 * nationality
 * language
 * ocupation
@@ -91,7 +128,9 @@ Update some attributes of the Author. Currently available:
 #### Body (example)
 ```
 { 
-  dateOfDeath: 2017-02-02,
+  dateOfBirth: 1984-02-22,
+  dateOfDeath: 2017-05-02,
+  gender: M,
   nationality: Argentina,
   language: Spanish,
   ocupation: Writer
@@ -105,6 +144,8 @@ Update some attributes of the Author. Currently available:
 
 Success: `200`,
 Error: `500`
+
+If no author was affected, you will get an `200` status with a message.
 
 ***
 
@@ -149,7 +190,7 @@ Success: `201`, Error: `500`
 
 ***
 
-### POST /{id}/review
+### POST /{id}/review - PROTECTED
 
 Add a review to an Author.
 
@@ -169,6 +210,27 @@ Success: `201`, Error: `500`
 
 ***
 
+### PATCH /like/{id} - PROTECTED
+Like an author.
+
+#### Body (example)
+
+```
+{
+  likes: 1,
+}
+```
+#### Response
+* status
+* nModified
+* message
+
+Success: `201`, Error: `500`
+
+If no author was affected, you will get an `200` status with a message.
+
+***
+
 ### DELETE /{id} - PROTECTED
 Delete an Author. The books made by this author won't be deleted.
 
@@ -179,3 +241,5 @@ Delete an Author. The books made by this author won't be deleted.
 
 Success: `200`,
 Error: `500`
+
+If no author was deleted, you will get an `200` status with a message.
