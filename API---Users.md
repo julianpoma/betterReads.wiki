@@ -141,7 +141,7 @@ Error: `500`
 
 ***
 
-PATCH /change-password/{id} - PROTECTED
+### PATCH /change-password/{id} - PROTECTED
 Change password of the user, if oldpassword is valid.
 
 #### Body (example)
