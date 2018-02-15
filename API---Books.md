@@ -226,9 +226,11 @@ Success: `201`, Error: `500`
 
 If no book was affected, you will get an `200` status with a message.
 
+***
+
 ### DELETE /{id}/{name}/{surname}
 Delete a book.
 
-This route will delete the book and also remove it from the author library.
+This route will delete the book and also remove it from the author library that matches {name} {surname}.
 
 Success: `201`, Error: `500`
