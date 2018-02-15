@@ -141,13 +141,41 @@ Error: `500`
 
 ***
 
-### DELETE /{id} - PROTECTED
-Delete an user.
+PATCH /change-password/{id} - PROTECTED
+Change password of the user, if oldpassword is valid.
+
+#### Body (example)
+```
+{
+  oldpassword: secret,
+  newpassword: supersecret
+}
+```
 
 #### Response
-* number of users deleted
-* status
 * message
 
 Success: `200`,
 Error: `500`
+
+If the password is incorrect, you will get a `500` status with a message.
+
+***
+
+### POST delete/{id} - PROTECTED
+Delete an user, if the password is valid.
+
+#### Body (example)
+```
+{
+  password: secret
+}
+```
+
+#### Response
+* message
+
+Success: `200`,
+Error: `500`
+
+If the password is incorrect, you will get a `500` status with a message.
